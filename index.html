@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="js-authentication">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>SignIn</title>
+</head>
+
+<body>
+    <div class="container-fluid bg">
+        <header>
+            <nav class="d-flex justify-content-between flex-column flex-md-row align-items-center gap-3 py-4">
+
+                <div class="fw-bold">🍃 ADVENTURE</div>
+                <div>
+                    <ul class="d-flex gap-3 justify-content-between list-unstyled text-decoration-none ">
+                        <li><a href="#home" class="text-decoration-none text-light">Home</a></li>
+                        <li><a href="#explore" class="text-decoration-none text-light">Explore</a></li>
+                        <li><a href="#contact" class="text-decoration-none text-light">Contact</a></li>
+                        <button class="btn btn-warning py-0 rounded-4  fw-bold py-1" id="loginBtn">Login</button>
+                    </ul>
+                </div>
+
+            </nav>
+        </header>
+
+        <!-- Home -->
+        <section id="home">
+            <div class="row justify-content-center align-items-center gap-5" style="min-height: 100vh;">
+                <div class="col-md-5 p-2">
+                    <h3>Travel</h3>
+                    <h1 class="display-4 fw-bold">EXPLORE HORIZONS</h1>
+                    <p class="fs-5">Where Your Dreams Destinations Become Reality.</p>
+                    <small>Embark on a journey where every corner of the world is within your reach</small>
+                </div>
+
+                <div class="col-md-4">
+                    <!-- login section -->
+                    <section id="loginSection" class="hidden">
+                        <div class="card shadow-sm" style="min-height: 420px;">
+                            <div class="card-body d-flex flex-column justify-content-center">
+                                <form action="" id="loginForm">
+                                    <div class="d-flex flex-column gap-3">
+                                        <div>
+                                            <label for="">Email</label>
+                                            <input type="email" id="loginMail" class="form-control">
+                                        </div>
+                                        <div>
+                                            <label for="">Password</label> <i class="bi bi-eye toggle-icon"
+                                                data-target="loginPassword"></i>
+                                            <input type="password" id="loginPassword" class="form-control">
+                                        </div>
+                                        <button class=" btn btn-success text-success-emphasis fw-bold w-100">Sign
+                                            in</button>
+
+                                        <p class="text-center"><i class="bi bi-dash-lg"></i> or <i
+                                                class="bi bi-dash-lg"></i>
+                                        </p>
+                                        <p class="text-center"><img
+                                                src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google"
+                                                width="20" height="20"> Sign in with Google</p>
+                                        <p class="text-center">Don't have an account?<a href="signUp.html"> create an
+                                                account</a>
+                                        </p>
+                                    </div>
+                                </form>
+                            </div>
+
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+    </div>
+    </section>
+    <!-- Explore -->
+
+    <div class="container text-white" id="explore">
+
+        <h6 class="text-center mt-3 display-5">Explore the Adventures </h6>
+        <div class="row justify-content-center g-4 p-4 mt-3">
+            <div class="col-lg-4 col-md-6">
+                <div class="card bg-light rounded-4 overflow-hidden text-center shadow-sm Adventure-card">
+                    <img src="https://i.pinimg.com/1200x/08/06/36/080636d4d0980b63c0db178b04401f98.jpg"
+                        alt="kodaikanal image" class="img-fluid">
+                    <h6 class="text-secondary mt-2 fw-bold">KODAIKANAL </h6>
+                    <p class="text-muted">The Princess of Hills</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card bg-light rounded-4 overflow-hidden text-center shadow-sm Adventure-card">
+                    <img src="https://i.pinimg.com/736x/a6/04/17/a60417f9086ed1c82bc8f5f5eaffa626.jpg" alt="ooty image"
+                        class="img-fluid ">
+                    <h6 class="text-secondary mt-2 fw-bold">OOTY </h6>
+                    <p class="text-muted">Where Nature Smiles</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card bg-light rounded-4 overflow-hidden text-center shadow-sm Adventure-card">
+                    <img src="https://i.pinimg.com/736x/8d/16/3b/8d163bbc941dd6752dc2fd55bff05649.jpg"
+                        alt="manali image" class="img-fluid ">
+                    <h6 class="text-secondary mt-2 fw-bold">MANALI </h6>
+                    <p class="text-muted">Mountain Touch the Sky</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card bg-light rounded-4 overflow-hidden text-center shadow-sm Adventure-card">
+                    <img src="https://i.pinimg.com/1200x/fd/74/b0/fd74b03f5b4bef13660bb2ddd160480e.jpg"
+                        alt="munnar image" class="img-fluid ">
+                    <h6 class="text-secondary mt-2 fw-bold">MUNNAR </h6>
+                    <p class="text-muted">Green and Mist</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card bg-light rounded-4 overflow-hidden text-center shadow-sm Adventure-card">
+                    <img src="https://i.pinimg.com/736x/bd/3b/bd/bd3bbd9a2f1b1e3fb5dcb4b7848821bc.jpg"
+                        alt="kodaikanal image" class="img-fluid ">
+                    <h6 class="text-secondary mt-2 fw-bold">DARJEELING</h6>
+                    <p class="text-muted">Magic of the Mountains</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="card bg-light rounded-4 overflow-hidden text-center shadow-sm Adventure-card">
+                    <img src="https://i.pinimg.com/1200x/1e/66/a0/1e66a01ff79e4d32f4a644aede2b4b08.jpg"
+                        alt="kodaikanal image" class="img-fluid">
+                    <h6 class="text-secondary mt-2 fw-bold">NAINITAL </h6>
+                    <p class="text-muted">A Lake City Cradled in Hills</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Footer-section -->
+    <footer class="bg-dark py-5 text-light" style="min-height:50vh;">
+        <div class="container text-center" id="contact">
+            <div class="row">
+                <div class="col-md-3 ">
+                    <h6 class="fw-bold">🍃 ADVENTURE</h6>
+                </div>
+                <div class="col-md-3 text-secondary">
+                    <h6 class="text-light">Links</h6>
+                    <p><a href="#home" class="text-decoration-none text-secondary">Home</a></p>
+                    <p><a href="#explore" class="text-decoration-none text-secondary">Explore</a></p>
+                    <p><a href="#contact" class="text-decoration-none text-secondary">Contact</a></p>
+
+                </div>
+                <div class="col-md-3 text-secondary">
+                    <h6 class="text-light">Contact Us</h6>
+                    <p>Adventure Travel<br>
+                        Anna Salai, Chennai-600018<br>
+                    </p>
+                    <p>+91 9876543210</p>
+                </div>
+                <div class="col-md-3 text-secondary">
+                    <h6 class="text-light">Social Share</h6>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <i class="bi bi-telephone"></i>
+                        <i class="bi bi-whatsapp"></i>
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-youtube"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="border-tops">
+            <div class="container">
+                <p class="mb-0  text-secondary text-center mt-4 border-top"> &copy copyright 2026. powered by
+                    AbinayaThirumaran</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
